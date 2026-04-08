@@ -1,0 +1,18 @@
+[project]
+name = "plt-iface-client"
+version = "0.1.0"
+description = "Terminal UI client for Doover Platform Interface"
+requires-python = ">=3.11"
+dependencies = [
+    "textual>=3.0.0",
+    "pydoover==1.0.0a5",
+    "grpcio>=1.60.0",
+    "grpcio-tools>=1.60.0",
+]
+
+[project.scripts]
+plt-iface-viewer = "plt_iface_client.app:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
